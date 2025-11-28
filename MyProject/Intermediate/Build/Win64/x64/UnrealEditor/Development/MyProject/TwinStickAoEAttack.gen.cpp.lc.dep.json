@@ -1,0 +1,15 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\jlarmat\\documents\\github\\towerdefense\\myproject\\intermediate\\build\\win64\\unrealeditor\\inc\\myproject\\uht\\twinstickaoeattack.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\jlarmat\\documents\\github\\towerdefense\\myproject\\intermediate\\build\\win64\\x64\\myprojecteditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\jlarmat\\documents\\github\\towerdefense\\myproject\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\myproject\\definitions.myproject.h",
+            "c:\\users\\jlarmat\\documents\\github\\towerdefense\\myproject\\source\\myproject\\variant_twinstick\\gameplay\\twinstickaoeattack.h",
+            "c:\\users\\jlarmat\\documents\\github\\towerdefense\\myproject\\intermediate\\build\\win64\\unrealeditor\\inc\\myproject\\uht\\twinstickaoeattack.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
