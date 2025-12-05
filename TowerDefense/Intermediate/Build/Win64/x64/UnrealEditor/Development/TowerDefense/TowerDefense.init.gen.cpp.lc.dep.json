@@ -1,0 +1,13 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\jlarmat\\documents\\github\\towerdefense\\towerdefense\\intermediate\\build\\win64\\unrealeditor\\inc\\towerdefense\\uht\\towerdefense.init.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\jlarmat\\documents\\github\\towerdefense\\towerdefense\\intermediate\\build\\win64\\x64\\towerdefenseeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\jlarmat\\documents\\github\\towerdefense\\towerdefense\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\towerdefense\\definitions.towerdefense.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

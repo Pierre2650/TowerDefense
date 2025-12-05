@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\TowerDefense.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\TowerDefense.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\TowerDefenseEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEditorPerProjectUserSettings.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\TowerDefense">
+      <UniqueIdentifier>{EEE2C4AD-FB1F-3AED-B33E-4699522A7E08}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\TowerDefense\TowerDefense.Build.cs">
+      <Filter>Source\TowerDefense</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\TowerDefense\TowerDefense.cpp">
+      <Filter>Source\TowerDefense</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TowerDefense\TowerDefense.h">
+      <Filter>Source\TowerDefense</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TowerDefense\TowerDefenseCharacter.cpp">
+      <Filter>Source\TowerDefense</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TowerDefense\TowerDefenseCharacter.h">
+      <Filter>Source\TowerDefense</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TowerDefense\TowerDefenseGameMode.cpp">
+      <Filter>Source\TowerDefense</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TowerDefense\TowerDefenseGameMode.h">
+      <Filter>Source\TowerDefense</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TowerDefense\TowerDefensePlayerController.cpp">
+      <Filter>Source\TowerDefense</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TowerDefense\TowerDefensePlayerController.h">
+      <Filter>Source\TowerDefense</Filter>
+    </ClInclude>
+    <Filter Include="Source\TowerDefense\Variant_Strategy">
+      <UniqueIdentifier>{64DE4A9D-4823-3525-B7E7-07D74472CFCB}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\TowerDefense\Variant_Strategy\StrategyGameMode.cpp">
+      <Filter>Source\TowerDefense\Variant_Strategy</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TowerDefense\Variant_Strategy\StrategyGameMode.h">
+      <Filter>Source\TowerDefense\Variant_Strategy</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TowerDefense\Variant_Strategy\StrategyPawn.cpp">
+      <Filter>Source\TowerDefense\Variant_Strategy</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TowerDefense\Variant_Strategy\StrategyPawn.h">
+      <Filter>Source\TowerDefense\Variant_Strategy</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TowerDefense\Variant_Strategy\StrategyPlayerController.cpp">
+      <Filter>Source\TowerDefense\Variant_Strategy</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TowerDefense\Variant_Strategy\StrategyPlayerController.h">
+      <Filter>Source\TowerDefense\Variant_Strategy</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TowerDefense\Variant_Strategy\StrategyUnit.cpp">
+      <Filter>Source\TowerDefense\Variant_Strategy</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TowerDefense\Variant_Strategy\StrategyUnit.h">
+      <Filter>Source\TowerDefense\Variant_Strategy</Filter>
+    </ClInclude>
+    <Filter Include="Source\TowerDefense\Variant_Strategy\UI">
+      <UniqueIdentifier>{BC114EF2-E51D-380B-B32E-FAC1FD157F81}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\TowerDefense\Variant_Strategy\UI\StrategyHUD.cpp">
+      <Filter>Source\TowerDefense\Variant_Strategy\UI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TowerDefense\Variant_Strategy\UI\StrategyHUD.h">
+      <Filter>Source\TowerDefense\Variant_Strategy\UI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TowerDefense\Variant_Strategy\UI\StrategyUI.cpp">
+      <Filter>Source\TowerDefense\Variant_Strategy\UI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TowerDefense\Variant_Strategy\UI\StrategyUI.h">
+      <Filter>Source\TowerDefense\Variant_Strategy\UI</Filter>
+    </ClInclude>
+    <Filter Include="Source\TowerDefense\Variant_TwinStick">
+      <UniqueIdentifier>{4A89418D-3CE3-3CA8-804A-69952B5B9B41}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\TowerDefense\Variant_TwinStick\TwinStickCharacter.cpp">
+      <Filter>Source\TowerDefense\Variant_TwinStick</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TowerDefense\Variant_TwinStick\TwinStickCharacter.h">
+      <Filter>Source\TowerDefense\Variant_TwinStick</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TowerDefense\Variant_TwinStick\TwinStickGameMode.cpp">
+      <Filter>Source\TowerDefense\Variant_TwinStick</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TowerDefense\Variant_TwinStick\TwinStickGameMode.h">
+      <Filter>Source\TowerDefense\Variant_TwinStick</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TowerDefense\Variant_TwinStick\TwinStickPlayerController.cpp">
+      <Filter>Source\TowerDefense\Variant_TwinStick</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TowerDefense\Variant_TwinStick\TwinStickPlayerController.h">
+      <Filter>Source\TowerDefense\Variant_TwinStick</Filter>
+    </ClInclude>
+    <Filter Include="Source\TowerDefense\Variant_TwinStick\AI">
+      <UniqueIdentifier>{78867BB4-6632-3598-94D2-E0A1AC8791B9}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\TowerDefense\Variant_TwinStick\AI\TwinStickAIController.cpp">
+      <Filter>Source\TowerDefense\Variant_TwinStick\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TowerDefense\Variant_TwinStick\AI\TwinStickAIController.h">
+      <Filter>Source\TowerDefense\Variant_TwinStick\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TowerDefense\Variant_TwinStick\AI\TwinStickNPC.cpp">
+      <Filter>Source\TowerDefense\Variant_TwinStick\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TowerDefense\Variant_TwinStick\AI\TwinStickNPC.h">
+      <Filter>Source\TowerDefense\Variant_TwinStick\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TowerDefense\Variant_TwinStick\AI\TwinStickNPCDestruction.cpp">
+      <Filter>Source\TowerDefense\Variant_TwinStick\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TowerDefense\Variant_TwinStick\AI\TwinStickNPCDestruction.h">
+      <Filter>Source\TowerDefense\Variant_TwinStick\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TowerDefense\Variant_TwinStick\AI\TwinStickSpawner.cpp">
+      <Filter>Source\TowerDefense\Variant_TwinStick\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TowerDefense\Variant_TwinStick\AI\TwinStickSpawner.h">
+      <Filter>Source\TowerDefense\Variant_TwinStick\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TowerDefense\Variant_TwinStick\AI\TwinStickStateTreeUtility.cpp">
+      <Filter>Source\TowerDefense\Variant_TwinStick\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TowerDefense\Variant_TwinStick\AI\TwinStickStateTreeUtility.h">
+      <Filter>Source\TowerDefense\Variant_TwinStick\AI</Filter>
+    </ClInclude>
+    <Filter Include="Source\TowerDefense\Variant_TwinStick\Gameplay">
+      <UniqueIdentifier>{2E96FA00-ECC5-35E6-9625-2D511CFA52E1}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\TowerDefense\Variant_TwinStick\Gameplay\TwinStickAoEAttack.cpp">
+      <Filter>Source\TowerDefense\Variant_TwinStick\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TowerDefense\Variant_TwinStick\Gameplay\TwinStickAoEAttack.h">
+      <Filter>Source\TowerDefense\Variant_TwinStick\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TowerDefense\Variant_TwinStick\Gameplay\TwinStickPickup.cpp">
+      <Filter>Source\TowerDefense\Variant_TwinStick\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TowerDefense\Variant_TwinStick\Gameplay\TwinStickPickup.h">
+      <Filter>Source\TowerDefense\Variant_TwinStick\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TowerDefense\Variant_TwinStick\Gameplay\TwinStickProjectile.cpp">
+      <Filter>Source\TowerDefense\Variant_TwinStick\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TowerDefense\Variant_TwinStick\Gameplay\TwinStickProjectile.h">
+      <Filter>Source\TowerDefense\Variant_TwinStick\Gameplay</Filter>
+    </ClInclude>
+    <Filter Include="Source\TowerDefense\Variant_TwinStick\UI">
+      <UniqueIdentifier>{7FA4F184-F8C4-3260-9CD9-EDB112571BE3}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\TowerDefense\Variant_TwinStick\UI\TwinStickUI.cpp">
+      <Filter>Source\TowerDefense\Variant_TwinStick\UI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TowerDefense\Variant_TwinStick\UI\TwinStickUI.h">
+      <Filter>Source\TowerDefense\Variant_TwinStick\UI</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
